@@ -49,4 +49,5 @@ let sx=null; addEventListener('touchstart',e=>sx=e.touches.length===1?e.touches[
 addEventListener('touchend',e=>{if(sx===null||san.classList.contains('to')||e.target.closest('#bar'))return; const d=e.changedTouches[0].clientX-sx; sx=null; if(Math.abs(d)>60)lat(d<0?1:-1);},{passive:true});
 function vua(){const m=san.clientWidth/san.clientHeight>1.3; if(m!==doi){doi=m;} ve();}
 addEventListener('resize',vua); doi=san.clientWidth/san.clientHeight>1.3; ve();
-</script></body></html>
+</script><script src="tai-de.js?v=1"></script>
+</body></html>
